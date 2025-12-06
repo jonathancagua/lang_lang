@@ -1,0 +1,3 @@
+source venv-llama/bin/activate
+
+streamlit run test.py
