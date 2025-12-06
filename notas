@@ -1,3 +1,5 @@
 source venv-llama/bin/activate
 
 streamlit run test.py
+
+pip freeze > requirements.txt
